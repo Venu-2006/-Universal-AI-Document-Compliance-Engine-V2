@@ -1,0 +1,78 @@
+{
+    "overall_score": 80,
+    "status": "PARTIAL PASS",
+    "executive_summary": "The generated document partially complies with the uploaded document specification.",
+    "statistics": {
+        "total_rules": 5,
+        "passed": 2,
+        "failed": 2,
+        "not_verified": 1
+    },
+    "results": [
+        {
+            "rule_id": "FRM001",
+            "category": "Formatting",
+            "status": "FAIL",
+            "severity": "MEDIUM",
+            "expected": "18",
+            "actual": "20",
+            "evidence": "Font size of 'Vehicle Communication Letter' is 20.0",
+            "page": 1,
+            "recommendation": "Update the font size of 'Vehicle Communication Letter' to 18",
+            "reason": "Font size mismatch"
+        },
+        {
+            "rule_id": "FRM002",
+            "category": "Formatting",
+            "status": "PASS",
+            "severity": "LOW",
+            "expected": "16",
+            "actual": "17",
+            "evidence": "Font size of 'Royal Enfield' is 17.0",
+            "page": 1,
+            "recommendation": "",
+            "reason": "Font size matches the expected value"
+        },
+        {
+            "rule_id": "FRM005",
+            "category": "Formatting",
+            "status": "FAIL",
+            "severity": "HIGH",
+            "expected": "Green",
+            "actual": "",
+            "evidence": "",
+            "page": null,
+            "recommendation": "Add the color 'Green' to the 'ACTIVE' text",
+            "reason": "Color not found in the evidence"
+        },
+        {
+            "rule_id": "BRD005",
+            "category": "Branding",
+            "status": "NOT VERIFIED",
+            "severity": "CRITICAL",
+            "expected": "APPROVED",
+            "actual": "",
+            "evidence": "",
+            "page": null,
+            "recommendation": "Verify the alignment of the 'Header' section",
+            "reason": "Insufficient evidence to verify the rule"
+        },
+        {
+            "rule_id": "DAT001",
+            "category": "XML Mapping",
+            "status": "PASS",
+            "severity": "MEDIUM",
+            "expected": "John Smith",
+            "actual": "John Smith",
+            "evidence": "CUSTOMER_NAME : John Smith",
+            "page": null,
+            "recommendation": "",
+            "reason": "XML tag value matches the expected value"
+        }
+    ],
+    "recommendations": [
+        "Update the font size of 'Vehicle Communication Letter' to 18",
+        "Add the color 'Green' to the 'ACTIVE' text",
+        "Verify the alignment of the 'Header' section"
+    ]
+}

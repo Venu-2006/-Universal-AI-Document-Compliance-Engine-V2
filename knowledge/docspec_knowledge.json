@@ -1,0 +1,465 @@
+{
+    "metadata": {
+        "document_name": "Vehicle Ownership Communication Letter",
+        "document_type": "Customer Communication",
+        "company": "Royal Enfield",
+        "business_unit": "Customer Experience",
+        "document_version": "1.0",
+        "effective_date": "01-Jan-2026",
+        "author": "Documentation Team",
+        "approved_by": "Business Head",
+        "language": "English",
+        "communication_channel": "PDF",
+        "template_id": "RE-OWN-001",
+        "letter_category": "Ownership Communication",
+        "status": "Active",
+        "number_of_pages": "Dynamic"
+    },
+    "formatting_rules": [
+        {
+            "rule_id": "FRM001",
+            "validation_type": "FONT_SIZE",
+            "locator": "Vehicle Communication Letter",
+            "property": "Size",
+            "expected": "18"
+        },
+        {
+            "rule_id": "FRM002",
+            "validation_type": "FONT_SIZE",
+            "locator": "Royal Enfield",
+            "property": "Size",
+            "expected": "16"
+        },
+        {
+            "rule_id": "FRM003",
+            "validation_type": "FONT_SIZE",
+            "locator": "IMPORTANT CUSTOMER NOTICE",
+            "property": "Size",
+            "expected": "14"
+        },
+        {
+            "rule_id": "FRM004",
+            "validation_type": "FONT_SIZE",
+            "locator": "<CUSTOMER_NAME>",
+            "property": "Size",
+            "expected": "12"
+        },
+        {
+            "rule_id": "FRM005",
+            "validation_type": "COLOR",
+            "locator": "ACTIVE",
+            "property": "Color",
+            "expected": "Green"
+        }
+    ],
+    "branding_rules": [
+        {
+            "rule_id": "BRD001",
+            "validation_type": "LOGO_PRESENCE",
+            "locator": "Logo",
+            "expected": "YES"
+        },
+        {
+            "rule_id": "BRD002",
+            "validation_type": "LOGO_POSITION",
+            "locator": "Logo",
+            "expected": "TOP_LEFT"
+        },
+        {
+            "rule_id": "BRD003",
+            "validation_type": "TEXT_EXISTS",
+            "locator": "Company Name",
+            "expected": "Royal Enfield"
+        },
+        {
+            "rule_id": "BRD004",
+            "validation_type": "TEXT_EXISTS",
+            "locator": "Corporate Address",
+            "expected": "Corporate Office Address"
+        },
+        {
+            "rule_id": "BRD005",
+            "validation_type": "ALIGNMENT",
+            "locator": "Header",
+            "expected": "APPROVED"
+        },
+        {
+            "rule_id": "BRD006",
+            "validation_type": "FONT",
+            "locator": "Header",
+            "expected": "APPROVED"
+        },
+        {
+            "rule_id": "BRD007",
+            "validation_type": "SPACING",
+            "locator": "Header",
+            "expected": "APPROVED"
+        },
+        {
+            "rule_id": "BRD008",
+            "validation_type": "IMAGE_COMPARISON",
+            "locator": "Logo",
+            "expected": "APPROVED"
+        },
+        {
+            "rule_id": "BRD009",
+            "validation_type": "PAGE1_EXISTS",
+            "locator": "Header",
+            "expected": "YES"
+        },
+        {
+            "rule_id": "BRD010",
+            "validation_type": "VISUAL_COMPARISON",
+            "locator": "Branding",
+            "expected": "APPROVED"
+        }
+    ],
+    "xml_mapping_rules": [
+        {
+            "rule_id": "DAT001",
+            "field_name": "Customer Name",
+            "xml_tag": "CUSTOMER_NAME",
+            "mandatory": "Yes",
+            "format_length": "Text",
+            "description": "Customer full name"
+        },
+        {
+            "rule_id": "DAT002",
+            "field_name": "Customer Address Line 1",
+            "xml_tag": "ADDRESS_LINE_1",
+            "mandatory": "Yes",
+            "format_length": "Text",
+            "description": "Address line 1"
+        },
+        {
+            "rule_id": "DAT003",
+            "field_name": "Customer Address Line 2",
+            "xml_tag": "ADDRESS_LINE_2",
+            "mandatory": "No",
+            "format_length": "Text",
+            "description": "Address line 2"
+        },
+        {
+            "rule_id": "DAT004",
+            "field_name": "City",
+            "xml_tag": "CITY",
+            "mandatory": "Yes",
+            "format_length": "Text",
+            "description": "Customer city"
+        },
+        {
+            "rule_id": "DAT005",
+            "field_name": "State",
+            "xml_tag": "STATE",
+            "mandatory": "Yes",
+            "format_length": "Text",
+            "description": "Customer state"
+        },
+        {
+            "rule_id": "DAT006",
+            "field_name": "PIN Code",
+            "xml_tag": "PIN_CODE",
+            "mandatory": "Yes",
+            "format_length": "6 Digits",
+            "description": "Postal code"
+        },
+        {
+            "rule_id": "DAT007",
+            "field_name": "Vehicle Registration Number",
+            "xml_tag": "REGISTRATION_NO",
+            "mandatory": "Yes",
+            "format_length": "Text",
+            "description": "Vehicle registration number"
+        },
+        {
+            "rule_id": "DAT008",
+            "field_name": "Chassis Number",
+            "xml_tag": "CHASSIS_NO",
+            "mandatory": "Yes",
+            "format_length": "Text",
+            "description": "Vehicle chassis number"
+        },
+        {
+            "rule_id": "DAT009",
+            "field_name": "Engine Number",
+            "xml_tag": "ENGINE_NO",
+            "mandatory": "Yes",
+            "format_length": "Text",
+            "description": "Vehicle engine number"
+        },
+        {
+            "rule_id": "DAT010",
+            "field_name": "Dealer Name",
+            "xml_tag": "DEALER_NAME",
+            "mandatory": "No",
+            "format_length": "Text",
+            "description": "Dealer information"
+        },
+        {
+            "rule_id": "DAT011",
+            "field_name": "Letter Date",
+            "xml_tag": "LETTER_DATE",
+            "mandatory": "Yes",
+            "format_length": "DD-MMM-YYYY",
+            "description": "Date shown on letter"
+        },
+        {
+            "rule_id": "DAT012",
+            "field_name": "Reference Number",
+            "xml_tag": "REFERENCE_NO",
+            "mandatory": "Yes",
+            "format_length": "Alphanumeric",
+            "description": "Letter reference number"
+        },
+        {
+            "rule_id": "DAT013",
+            "field_name": "Customer ID",
+            "xml_tag": "CUSTOMER_ID",
+            "mandatory": "No",
+            "format_length": "Alphanumeric",
+            "description": "Unique customer identifier"
+        },
+        {
+            "rule_id": "DAT014",
+            "field_name": "Customer Number",
+            "xml_tag": "CUSTOMER_NUMBER",
+            "mandatory": "No",
+            "format_length": "Alphanumeric",
+            "description": "Alternate customer identifier"
+        },
+        {
+            "rule_id": "DAT015",
+            "field_name": "Email Address",
+            "xml_tag": "EMAIL_ID",
+            "mandatory": "No",
+            "format_length": "Email Format",
+            "description": "Customer email address"
+        },
+        {
+            "rule_id": "DAT016",
+            "field_name": "Customer Type",
+            "xml_tag": "CUSTOMER_TYPE",
+            "mandatory": "No",
+            "format_length": "Text",
+            "description": "Customer classification"
+        },
+        {
+            "rule_id": "DAT017",
+            "field_name": "Loyalty Level",
+            "xml_tag": "LOYALTY_LEVEL",
+            "mandatory": "No",
+            "format_length": "Text",
+            "description": "Loyalty program level"
+        },
+        {
+            "rule_id": "DAT018",
+            "field_name": "Warranty Status",
+            "xml_tag": "WARRANTY_STATUS",
+            "mandatory": "No",
+            "format_length": "ACTIVE / EXPIRED",
+            "description": "Vehicle warranty status"
+        },
+        {
+            "rule_id": "DAT019",
+            "field_name": "Warranty Expiry Date",
+            "xml_tag": "WARRANTY_EXPIRY_DATE",
+            "mandatory": "No",
+            "format_length": "DD-MMM-YYYY",
+            "description": "Warranty expiry date"
+        },
+        {
+            "rule_id": "DAT020",
+            "field_name": "Service Due Date",
+            "xml_tag": "SERVICE_DUE_DATE",
+            "mandatory": "No",
+            "format_length": "DD-MMM-YYYY",
+            "description": "Next service due date"
+        },
+        {
+            "rule_id": "DAT021",
+            "field_name": "Insurance Status",
+            "xml_tag": "INSURANCE_STATUS",
+            "mandatory": "No",
+            "format_length": "ACTIVE / EXPIRED",
+            "description": "Insurance policy status"
+        },
+        {
+            "rule_id": "DAT022",
+            "field_name": "Insurance Expiry Date",
+            "xml_tag": "INSURANCE_EXPIRY_DATE",
+            "mandatory": "No",
+            "format_length": "DD-MMM-YYYY",
+            "description": "Insurance expiry date"
+        },
+        {
+            "rule_id": "DAT023",
+            "field_name": "Promotion Eligible",
+            "xml_tag": "PROMOTION_ELIGIBLE",
+            "mandatory": "No",
+            "format_length": "YES / NO",
+            "description": "Promotion eligibility flag"
+        },
+        {
+            "rule_id": "DAT024",
+            "field_name": "Promotion End Date",
+            "xml_tag": "PROMOTION_END_DATE",
+            "mandatory": "No",
+            "format_length": "DD-MMM-YYYY",
+            "description": "Promotion validity date"
+        },
+        {
+            "rule_id": "DAT025",
+            "field_name": "Dealer Contact",
+            "xml_tag": "DEALER_CONTACT",
+            "mandatory": "No",
+            "format_length": "Text",
+            "description": "Dealer contact information"
+        }
+    ],
+    "xml_validation_rules": [
+        {
+            "rule_id": "DAT013",
+            "requirement": "XML tag must exist if marked Mandatory = Yes"
+        },
+        {
+            "rule_id": "DAT014",
+            "requirement": "XML value must not be blank for mandatory fields"
+        },
+        {
+            "rule_id": "DAT015",
+            "requirement": "XML values must be displayed only where referenced in the DocSpec"
+        },
+        {
+            "rule_id": "DAT016",
+            "requirement": "XML tags not referenced in the DocSpec should be ignored"
+        },
+        {
+            "rule_id": "DAT017",
+            "requirement": "XML values displayed in the generated letter must exactly match the XML source value"
+        },
+        {
+            "rule_id": "DAT018",
+            "requirement": "XML field format must comply with the specified format"
+        }
+    ],
+    "conditional_rules": [
+        {
+            "rule_id": "CON001",
+            "condition": "CUSTOMER_ID exists",
+            "expected_action": "Display Customer ID"
+        },
+        {
+            "rule_id": "CON002",
+            "condition": "CUSTOMER_ID missing",
+            "expected_action": "Display Customer Number"
+        },
+        {
+            "rule_id": "CON003",
+            "condition": "REGISTRATION_NO exists",
+            "expected_action": "Display Registration Number"
+        },
+        {
+            "rule_id": "CON004",
+            "condition": "CHASSIS_NO exists",
+            "expected_action": "Display Chassis Number"
+        },
+        {
+            "rule_id": "CON005",
+            "condition": "ENGINE_NO exists",
+            "expected_action": "Display Engine Number"
+        },
+        {
+            "rule_id": "CON006",
+            "condition": "DEALER_NAME exists",
+            "expected_action": "Display Dealer Name"
+        },
+        {
+            "rule_id": "CON007",
+            "condition": "EMAIL_ID exists",
+            "expected_action": "Display Email ID"
+        },
+        {
+            "rule_id": "CON008",
+            "condition": "CUSTOMER_TYPE = PREMIUM",
+            "expected_action": "Display Premium Customer Section"
+        },
+        {
+            "rule_id": "CON009",
+            "condition": "LOYALTY_LEVEL = GOLD",
+            "expected_action": "Display Gold Loyalty Section"
+        },
+        {
+            "rule_id": "CON010",
+            "condition": "WARRANTY_STATUS = ACTIVE",
+            "expected_action": "Display Active Warranty Section"
+        },
+        {
+            "rule_id": "CON011",
+            "condition": "WARRANTY_STATUS = EXPIRED",
+            "expected_action": "Display Warranty Warning Section"
+        },
+        {
+            "rule_id": "CON012",
+            "condition": "SERVICE_DUE_DATE exists",
+            "expected_action": "Display Service Information Section"
+        },
+        {
+            "rule_id": "CON013",
+            "condition": "INSURANCE_STATUS = ACTIVE",
+            "expected_action": "Display Insurance Active Section"
+        },
+        {
+            "rule_id": "CON014",
+            "condition": "INSURANCE_STATUS = EXPIRED",
+            "expected_action": "Display Insurance Warning Section"
+        },
+        {
+            "rule_id": "CON015",
+            "condition": "PROMOTION_ELIGIBLE = YES",
+            "expected_action": "Display Promotional Offer Section"
+        },
+        {
+            "rule_id": "CON016",
+            "condition": "DEALER_CONTACT exists",
+            "expected_action": "Display Dealer Contact Information"
+        }
+    ],
+    "inline_conditions": [
+        {
+            "condition": "IF CUSTOMER_ID EXISTS",
+            "content": "Customer ID : <CUSTOMER_ID>"
+        },
+        {
+            "condition": "ELSE",
+            "content": "Customer Number : <CUSTOMER_NUMBER>"
+        },
+        {
+            "condition": "IF CUSTOMER_TYPE = PREMIUM",
+            "content": "Premium Customer"
+        },
+        {
+            "condition": "IF LOAN_AMOUNT > 500000",
+            "content": "Display Premium Loan Section"
+        },
+        {
+            "condition": "IF EMI_AMOUNT > 10000",
+            "content": "Display EMI Warning"
+        },
+        {
+            "condition": "IF INSURANCE_STATUS = ACTIVE",
+            "content": "Display Insurance Section"
+        },
+        {
+            "condition": "IF LOYALTY_LEVEL = GOLD",
+            "content": "Gold Loyalty Member\nYou are eligible for Gold Loyalty Rewards and Special Offers."
+        },
+        {
+            "condition": "IF WARRANTY_STATUS = ACTIVE",
+            "content": "Your vehicle warranty is currently ACTIVE.\nWarranty Expiry Date : <WARRANTY_EXPIRY_DATE>"
+        },
+        {
+            "condition": "IF WARRANTY_STATUS = EXPIRED",
+            "content": "WARNING\nYour vehicle warranty has expired.\nPlease contact your nearest dealer for warranty extension options."
+        }
+    ]
+}

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<VehicleCommunicationLetter>
+
+    <!-- ========================= -->
+    <!-- DOCUMENT INFORMATION -->
+    <!-- ========================= -->
+
+    <LETTER_DATE>01-Jan-2026</LETTER_DATE>
+    <REFERENCE_NO>REF20260001</REFERENCE_NO>
+    <TEMPLATE_ID>RE-OWN-001</TEMPLATE_ID>
+    <DOCUMENT_VERSION>1.0</DOCUMENT_VERSION>
+    <LANGUAGE>ENGLISH</LANGUAGE>
+
+    <!-- ========================= -->
+    <!-- CUSTOMER INFORMATION -->
+    <!-- ========================= -->
+
+    <CUSTOMER_ID>RE123456</CUSTOMER_ID>
+    <CUSTOMER_NUMBER>CN12345</CUSTOMER_NUMBER>
+
+    <CUSTOMER_NAME>John Smith</CUSTOMER_NAME>
+    <CUSTOMER_TYPE>PREMIUM</CUSTOMER_TYPE>
+    <LOYALTY_LEVEL>GOLD</LOYALTY_LEVEL>
+
+    <!-- ========================= -->
+    <!-- ADDRESS -->
+    <!-- ========================= -->
+
+    <ADDRESS_LINE_1>12 Lake View Road</ADDRESS_LINE_1>
+    <ADDRESS_LINE_2>Anna Nagar</ADDRESS_LINE_2>
+    <ADDRESS_LINE_3></ADDRESS_LINE_3>
+
+    <CITY>Chennai</CITY>
+    <STATE>Tamil Nadu</STATE>
+    <COUNTRY>India</COUNTRY>
+    <PIN_CODE>600040</PIN_CODE>
+
+    <!-- ========================= -->
+    <!-- CONTACT -->
+    <!-- ========================= -->
+
+    <EMAIL_ID>john.smith@email.com</EMAIL_ID>
+    <MOBILE_NUMBER>9876543210</MOBILE_NUMBER>
+
+    <!-- ========================= -->
+    <!-- VEHICLE -->
+    <!-- ========================= -->
+
+    <REGISTRATION_NO>TN09AB1234</REGISTRATION_NO>
+    <CHASSIS_NO>ME3U123456789</CHASSIS_NO>
+    <ENGINE_NO>EN987654321</ENGINE_NO>
+
+    <MODEL_NAME>Classic 350</MODEL_NAME>
+    <MODEL_YEAR>2025</MODEL_YEAR>
+    <FUEL_TYPE>Petrol</FUEL_TYPE>
+
+    <!-- ========================= -->
+    <!-- DEALER -->
+    <!-- ========================= -->
+
+    <DEALER_ID>DLR1001</DEALER_ID>
+    <DEALER_NAME>Chennai Motors</DEALER_NAME>
+    <DEALER_CONTACT>044-23456789</DEALER_CONTACT>
+    <DEALER_EMAIL>dealer@royalenfield.com</DEALER_EMAIL>
+
+    <!-- ========================= -->
+    <!-- WARRANTY -->
+    <!-- ========================= -->
+
+    <WARRANTY_STATUS>ACTIVE</WARRANTY_STATUS>
+    <WARRANTY_START_DATE>01-Jan-2025</WARRANTY_START_DATE>
+    <WARRANTY_EXPIRY_DATE>01-Jan-2027</WARRANTY_EXPIRY_DATE>
+
+    <!-- ========================= -->
+    <!-- SERVICE -->
+    <!-- ========================= -->
+
+    <SERVICE_DUE_DATE>15-Feb-2026</SERVICE_DUE_DATE>
+    <LAST_SERVICE_DATE>15-Aug-2025</LAST_SERVICE_DATE>
+    <SERVICE_TYPE>Periodic</SERVICE_TYPE>
+
+    <!-- ========================= -->
+    <!-- INSURANCE -->
+    <!-- ========================= -->
+
+    <INSURANCE_STATUS>ACTIVE</INSURANCE_STATUS>
+    <INSURANCE_PROVIDER>ABC Insurance</INSURANCE_PROVIDER>
+    <INSURANCE_POLICY_NO>POL123456789</INSURANCE_POLICY_NO>
+    <INSURANCE_EXPIRY_DATE>01-Jun-2027</INSURANCE_EXPIRY_DATE>
+
+    <!-- ========================= -->
+    <!-- PROMOTION -->
+    <!-- ========================= -->
+
+    <PROMOTION_ELIGIBLE>YES</PROMOTION_ELIGIBLE>
+    <PROMOTION_NAME>Accessories Discount</PROMOTION_NAME>
+    <PROMOTION_DISCOUNT>15%</PROMOTION_DISCOUNT>
+    <PROMOTION_END_DATE>31-Mar-2026</PROMOTION_END_DATE>
+
+    <!-- ========================= -->
+    <!-- FUTURE BUSINESS FIELDS -->
+    <!-- ========================= -->
+
+    <LOAN_AMOUNT>800000</LOAN_AMOUNT>
+    <EMI_AMOUNT>14500</EMI_AMOUNT>
+
+</VehicleCommunicationLetter>
